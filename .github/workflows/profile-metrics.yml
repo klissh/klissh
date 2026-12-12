@@ -35,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=klissh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=34d399&text_color=c9d1d9&ring_color=818cf8
+          options: username=klissh&show_icons=true&hide_border=true&bg_color=030712&title_color=10b981&icon_color=34d399&text_color=94a3b8&ring_color=0d9488
           path: dist/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -44,7 +44,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=klissh&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=0284c7&icon_color=059669&text_color=1f2328&ring_color=4f46e5
+          options: username=klissh&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0d9488&icon_color=10b981&text_color=475569&ring_color=0d9488
           path: dist/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -53,7 +53,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=klissh&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9
+          options: username=klissh&layout=compact&langs_count=6&hide_border=true&bg_color=030712&title_color=10b981&text_color=94a3b8
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -62,7 +62,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=klissh&layout=compact&langs_count=6&hide_border=true&bg_color=f6f8fa&title_color=0284c7&text_color=1f2328
+          options: username=klissh&layout=compact&langs_count=6&hide_border=true&bg_color=ffffff&title_color=0d9488&text_color=475569
           path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"

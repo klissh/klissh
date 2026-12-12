@@ -1,3 +1,4 @@
+<!-- Theme-Sensitive Hero Banner -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -11,33 +12,36 @@
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/muhammad-muhibuddin-mukhlish/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0D9488?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:muhammad.muhibuddin.mukhlish@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
 ---
 
-### About Me
+## About Me
 
-I bridge full-stack software engineering and applied machine learning to turn deep learning models into reliable, production-ready web and IoT systems.
+I am **Muhammad Muhibuddin Mukhlish**, an Informatics Engineering student at **Jakarta State Polytechnic (PNJ)** focusing on the intersection of **Software Engineering** and **Applied AI/ML**. I build end-to-end software systems that turn deep learning models — across **Computer Vision** and **Natural Language Processing** — into reliable, production-ready web and IoT products.
 
-- **Currently Building**: End-to-end AI-powered products — from hybrid receipt extraction pipelines (`LayoutLMv3` + OCR) to real-time AIoT hygiene surveillance (`YOLOv8` + ESP32).
+> *"Building software where clean engineering meets practical machine intelligence."*
+
+- **Currently Building**: Multimodal receipt OCR pipelines (`LayoutLMv3` + DBNet/EasyOCR) and real-time AIoT computer vision surveillance (`YOLOv8` + ESP32).
 - **Focus Areas**: Software Engineering, Machine Learning, Computer Vision (CV), and Natural Language Processing (NLP).
-- **Education**: Informatics Engineering Student at **Jakarta State Polytechnic (PNJ)**.
+- **Education**: Informatics Engineering Student, **Jakarta State Polytechnic (PNJ)**.
+- **Portfolio & Contact**: [mukhlish-portofolio.vercel.app](https://mukhlish-portofolio.vercel.app) · [muhammad.muhibuddin.mukhlish@gmail.com](mailto:muhammad.muhibuddin.mukhlish@gmail.com)
 
 ---
 
-### Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/klissh/cuklis-portofolio">Personal Portfolio</a></strong> · <a href="https://mukhlish-portofolio.vercel.app">Live Demo</a>
       <br />
-      Interactive developer portfolio featuring smooth WebGL/motion choreography, dynamic project showcases, and Supabase storage lifecycle tooling.
+      Interactive developer portfolio featuring smooth WebGL/motion choreography, dynamic project showcases, and Supabase storage lifecycle automation.
       <br /><br />
       <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code>
     </td>
@@ -69,20 +73,48 @@ I bridge full-stack software engineering and applied machine learning to turn de
 
 ---
 
-### Tech Stack
+## Technical Skills
 
-| Domain | Technologies |
-| --- | --- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
-| **AI / ML & Data** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white) |
-| **Web & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
-| **Database & DevOps** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+### Languages
+![Python](https://img.shields.io/badge/Python-10B981?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D9488?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-0D9488?style=flat-square&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-10B981?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=white)
+
+### AI / ML & Data
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-10B981?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0D9488?style=flat-square&logo=huggingface&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-10B981?style=flat-square&logo=fastapi&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-0D9488?style=flat-square&logo=jupyter&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-10B981?style=flat-square&logo=kaggle&logoColor=white)
+
+### Web & Mobile
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0D9488?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-10B981?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D9488?style=flat-square&logo=tailwindcss&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-10B981?style=flat-square&logo=flutter&logoColor=white)
+
+### Database & DevOps
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D9488?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-10B981?style=flat-square&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-0D9488?style=flat-square&logo=firebase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-10B981?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D9488?style=flat-square&logo=githubactions&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-10B981?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-### GitHub Activity & Engineering Metrics
+## GitHub Metrics & Activity
 
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klissh/klissh/output/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klissh/klissh/output/stats-light.svg" />
@@ -93,14 +125,19 @@ I bridge full-stack software engineering and applied machine learning to turn de
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klissh/klissh/output/top-langs-light.svg" />
     <img src="https://raw.githubusercontent.com/klissh/klissh/output/top-langs-dark.svg" alt="klissh Top Languages" width="49%" />
   </picture>
-</div>
+</p>
 
-<br />
-
-<div align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klissh/klissh/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klissh/klissh/output/github-snake-light.svg" />
     <img src="https://raw.githubusercontent.com/klissh/klissh/output/github-snake-dark.svg" alt="klissh Contribution Snake" width="100%" />
   </picture>
-</div>
+</p>
+
+---
+
+<p align="center">
+  Engineered by <a href="https://mukhlish-portofolio.vercel.app" target="_blank" rel="noopener noreferrer"><strong>Muhammad Muhibuddin Mukhlish</strong></a><br />
+  <sub>Software Engineering &amp; Applied AI/ML · Self-hosted metrics updated daily via GitHub Actions</sub>
+</p>
